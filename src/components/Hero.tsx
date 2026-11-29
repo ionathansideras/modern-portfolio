@@ -30,7 +30,7 @@ export default function Hero() {
         gsap.fromTo(
             ".hero-button",
             { y: 40, opacity: 0 },
-            { y: 0, opacity: 1, duration: 1 }
+            { y: 0, opacity: 1, duration: 1 },
         );
     }, []);
 
@@ -43,7 +43,7 @@ export default function Hero() {
                     opacity: 0.3,
                     duration: 1,
                     ease: "power2.out",
-                }
+                },
             );
 
             gsap.to(
@@ -54,7 +54,7 @@ export default function Hero() {
                     duration: 1,
                     delay: 0.5,
                     ease: "power2.out",
-                }
+                },
             );
 
             gsap.to(".gradient-hero2", {
@@ -94,7 +94,9 @@ export default function Hero() {
                     <h1
                         key={index}
                         className={`stagger-box-hero ${
-                            index > 4 ? "hero-text-purple" : ""
+                            index > 5 || (index < 4 && index > 1)
+                                ? "hero-text-purple"
+                                : ""
                         } `}
                     >
                         {item}
@@ -118,7 +120,7 @@ export default function Hero() {
                         marginRight: "10px",
                     }}
                 />
-                Check my Work
+                Check my Projects
             </Button>
         </main>
     );

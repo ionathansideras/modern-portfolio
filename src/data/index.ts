@@ -1,4 +1,5 @@
 import BookingWebSite from "../assets/bookingWebSite.webp";
+import normaSofa from "../assets/normaSofa.webp";
 import mui from "../assets/mui.svg";
 import react from "../assets/re.svg";
 import ts from "../assets/ts.svg";
@@ -39,10 +40,10 @@ export const links = [
 ];
 
 export const heroContent = {
-    title: "Welcome to My Portfolio",
-    main: "Always creating Beautiful & Functional Web Experiences",
+    title: "Full-Stack Developer",
+    main: "Building Powerful Web Applications & Immersive 3D Experiences",
     description:
-        "Im Ionathan the Frontend Developer & this is my corner of the web!",
+        "Hey, I'm Ionathan! I build modern web applications from frontend to backend, with a special love for interactive 3D, creative development, and pushing the boundaries of what's possible on the web.",
 };
 
 export const projects = [
@@ -50,7 +51,7 @@ export const projects = [
         img: BookingWebSite,
         title: "Fullstack Booking Web App",
         description:
-            "A full-stack booking web app with an admin panel, built using Next.js, MySQL, rate limiter, email system and MUI. It allows users to book accommodations and manage their bookings.",
+            "A full-stack booking web app with an admin panel, built using Next.js, MySQL, rate limiter, email system and MUI as a design system. It allows users to book accommodations and manage their bookings.",
         codebaseUrl: "https://github.com/ionathansideras/bookingsite/tree/main",
         liveUrl: "https://airpnp.ionathansideras.com/",
         techStack: [
@@ -58,6 +59,19 @@ export const projects = [
             { icon: react, name: "React" },
             { icon: mysql, name: "MySQL" },
             { icon: mui, name: "MUI" },
+        ],
+    },
+    {
+        img: normaSofa,
+        title: "Interactive 3D Furniture Configurator",
+        description:
+            "A feature-rich 3D product configurator that lets users create countless modular sofa combinations, visualize dimensions in real time, and explore dynamic pricing across multiple currencies. Includes localization, PDF installation guides, and performance optimizations for smooth 3D rendering even on low-end devices.",
+        liveUrl: "https://configurator.ionathansideras.com/",
+        techStack: [
+            { icon: next, name: "Next.js" },
+            { icon: react, name: "React" },
+            { icon: ts, name: "TypeScript" },
+            { icon: three, name: "Three.js" },
         ],
     },
     // {
@@ -76,7 +90,7 @@ export const projects = [
     // },
     {
         img: gamingsite,
-        title: "Gaming Lading page",
+        title: "Zentry Landing page",
         description:
             "A fully modern, highly animated, and interactive landing page experience. Click the music button in the top right, scroll, and immerse yourself in the magic of gaming.",
         codebaseUrl: "https://github.com/ionathansideras/game-landing-page",
@@ -86,6 +100,21 @@ export const projects = [
             { icon: react, name: "React" },
             { icon: ts, name: "Typescript" },
             { icon: tw, name: "Tailwind CSS" },
+        ],
+    },
+
+    {
+        img: iphone,
+        title: "iPhone 15 Pro website clone",
+        description:
+            "A clone of the iPhone 15 Pro website, showcasing the features and specifications of the device. It also includes smooth animations and 3D interactive elements.",
+        codebaseUrl: "https://github.com/ionathansideras/3d-iphone-website",
+        liveUrl: "https://iphone.ionathansideras.com",
+        techStack: [
+            { icon: react, name: "React" },
+            { icon: tw, name: "Tailwind CSS" },
+            { icon: gsap, name: "GSAP" },
+            { icon: three, name: "Three.js" },
         ],
     },
     {
@@ -100,20 +129,6 @@ export const projects = [
             { icon: react, name: "React" },
             { icon: js, name: "JavaScript" },
             { icon: tw, name: "Tailwind CSS" },
-        ],
-    },
-    {
-        img: iphone,
-        title: "iPhone 15 Pro website clone",
-        description:
-            "A clone of the iPhone 15 Pro website, showcasing the features and specifications of the device. It also includes smooth animations and 3D interactive elements.",
-        codebaseUrl: "https://github.com/ionathansideras/3d-iphone-website",
-        liveUrl: "https://iphone.ionathansideras.com",
-        techStack: [
-            { icon: react, name: "React" },
-            { icon: tw, name: "Tailwind CSS" },
-            { icon: gsap, name: "GSAP" },
-            { icon: three, name: "Three.js" },
         ],
     },
     {
@@ -159,10 +174,10 @@ export const projects = [
 ];
 
 export const aboutMe = [
-    "Even though i'm a Frontend Developer, I have experience in Backend Development as well.",
-    "I constantly try to improve my tech stack.",
-    "Open communication & collaboration is my priority.",
-    "Always open to new opportunities and challenges.",
+    "Full-Stack Developer passionate about building complete, scalable web applications from frontend to backend.",
+    "I have a special love for 3D web experiences, interactive interfaces, animations, and creative development.",
+    "Always exploring new technologies, improving my tech stack, and experimenting with AI-powered development workflows.",
+    "I value clean code, problem-solving, open communication, and building meaningful products through collaboration.",
 ];
 
 export const experience = [
@@ -175,7 +190,7 @@ export const experience = [
     {
         title: "Frontend Developer",
         description:
-            "I worked at Three Deers for 2 years, where I developed and maintained various projects.",
+            "I worked at Three Deers for 2 years, where I developed and maintained various innovative projects.",
         img: threeDeers,
         imgClassName: "experience-photo-2",
     },
