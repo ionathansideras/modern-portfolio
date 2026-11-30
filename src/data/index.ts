@@ -66,7 +66,7 @@ export const projects = [
         title: "Interactive 3D Furniture Configurator",
         description:
             "A feature-rich 3D product configurator that lets users create countless modular sofa combinations, visualize dimensions in real time, and explore dynamic pricing across multiple currencies. Includes localization, PDF installation guides, and performance optimizations for smooth 3D rendering even on low-end devices.",
-        liveUrl: "https://configurator.ionathansideras.com/",
+        liveUrl: "https://sofa.ionathansideras.com/",
         techStack: [
             { icon: next, name: "Next.js" },
             { icon: react, name: "React" },
