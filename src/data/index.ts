@@ -109,7 +109,7 @@ export const projects = [
         description:
             "A clone of the iPhone 15 Pro website, showcasing the features and specifications of the device. It also includes smooth animations and 3D interactive elements.",
         codebaseUrl: "https://github.com/ionathansideras/3d-iphone-website",
-        liveUrl: "https://iphone.ionathansideras.com",
+        liveUrl: "https://phone.ionathansideras.com",
         techStack: [
             { icon: react, name: "React" },
             { icon: tw, name: "Tailwind CSS" },
@@ -149,7 +149,7 @@ export const projects = [
         description:
             "A 3D car configurator that allows users to customize the Porsche with different colors and features. It uses R3F for the 3D rendering and React for the frontend.",
         codebaseUrl: "https://github.com/ionathansideras/3d-configurator",
-        liveUrl: "https://porsche.ionathansideras.com",
+        liveUrl: "https://car.ionathansideras.com",
         techStack: [
             { icon: vite, name: "Vite" },
             { icon: react, name: "React" },
